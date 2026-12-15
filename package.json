@@ -1,0 +1,45 @@
+{
+  "name": "dsh-dafeiyu-effort-forms",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "大肥鱼推理形态：把模型选择器的推理等级显示为大肥鱼的不同形态。",
+  "license": "MIT",
+  "author": "qunny0",
+  "homepage": "https://github.com/qunny0/dafeiyu-effort-forms#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qunny0/dafeiyu-effort-forms.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qunny0/dafeiyu-effort-forms/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "reasoning-effort",
+    "ui",
+    "大肥鱼"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  }
+}

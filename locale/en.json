@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dafeiyu reasoning forms",
+    "description": "Shows each reasoning effort in the model selector as a different form of the blue fat fish: off is 摸鱼 (slacking), low is 小肥鱼 (little fat fish), high is 肥鱼 (fat fish), and max is 大肥鱼 (big fat fish). The fish names are Chinese labels; emoji distinguish the forms. On DeepSeek routes, off appears only when it is that model's default, and minimal/medium/xhigh belong to other providers that advertise them. Only display names change; the reasoningEffort id sent to the model stays the same. The same display names also appear wherever effort metadata is shown, such as subagent model listings. Turning the plugin off restores the adapter's original names."
+  }
+}
